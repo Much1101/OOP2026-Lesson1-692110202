@@ -5,6 +5,8 @@ public class Book {
     String isbn;
     String title;
     String author;
+    int year;
+    Boolean available = true;
 
     // TODO 2: void printInfo()      prints exactly: Java Basics by Suda (2024)
     void printInfo(){
