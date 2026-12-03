@@ -3,6 +3,6 @@ public class Hello {
     // TODO: write the main method. It prints exactly: Hello, Java!
     public static void main (String[] args)
     {
-        System.out.println("Hello world");
+        System.out.println("Hello, Java!");
     }
 }
